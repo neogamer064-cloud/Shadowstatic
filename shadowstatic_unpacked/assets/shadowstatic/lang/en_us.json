@@ -1,0 +1,14 @@
+{
+    "itemGroup.shadowstatic":  "Shadow Static: TV Void",
+    "item.shadowstatic.tv_remote":  "Terminal Warden Teleport Remote",
+    "item.shadowstatic.void_mirror":  "Void Navigator Mirror",
+    "item.shadowstatic.tv_access_key":  "TV Base Access Key",
+    "item.shadowstatic.lore_chip":  "Damaged Memory Chip",
+    "block.shadowstatic.ai_terminal":  "AI Terminal",
+    "block.shadowstatic.crane_girder":  "Crane Girder",
+    "block.shadowstatic.rusted_crane_girder":  "Rusted Moldy Crane Girder",
+    "block.shadowstatic.crane_cable_block":  "Heavy Hoist Cable",
+    "block.shadowstatic.moldy_steel_plating":  "Moldy Steel Plating",
+    "block.shadowstatic.neural_tv_web":  "Signal Neural Web",
+    "entity.shadowstatic.fallen_prototype_mk4":  "Fallen Prototype MK-4"
+}

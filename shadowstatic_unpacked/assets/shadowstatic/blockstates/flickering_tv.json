@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=true":  { "model": "shadowstatic:block/mega_screen_block" },
+    "lit=false": { "model": "shadowstatic:block/mega_screen_block" }
+  }
+}

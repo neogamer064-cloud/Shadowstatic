@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"shadowstatic:block/fallen_tv_worker"},"facing=south":{"model":"shadowstatic:block/fallen_tv_worker","y":180},"facing=west":{"model":"shadowstatic:block/fallen_tv_worker","y":270},"facing=east":{"model":"shadowstatic:block/fallen_tv_worker","y":90}}}

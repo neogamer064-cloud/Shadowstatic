@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "shadowstatic:block/neural_tv_web"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "shadowstatic:block/mega_screen_block" },
+    "facing=south": { "model": "shadowstatic:block/mega_screen_block", "y": 180 },
+    "facing=west":  { "model": "shadowstatic:block/mega_screen_block", "y": 270 },
+    "facing=east":  { "model": "shadowstatic:block/mega_screen_block", "y": 90 }
+  }
+}

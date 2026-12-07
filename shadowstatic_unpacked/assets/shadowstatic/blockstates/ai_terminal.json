@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "shadowstatic:block/ai_terminal"
+    }
+  }
+}
