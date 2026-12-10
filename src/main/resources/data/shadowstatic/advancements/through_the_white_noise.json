@@ -1,0 +1,14 @@
+{
+  "display": {
+    "icon": { "item": "shadowstatic:lore_chip" },
+    "title": { "text": "Through the White Noise" },
+    "description": { "text": "Восстановите полную картину сигнала за экраном" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "all_30_chips": { "trigger": "minecraft:impossible" }
+  }
+}
